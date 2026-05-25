@@ -1,0 +1,3 @@
+com\chatapp\models\Message.class
+com\chatapp\main\QuickChatApp.class
+com\chatapp\services\Login.class
